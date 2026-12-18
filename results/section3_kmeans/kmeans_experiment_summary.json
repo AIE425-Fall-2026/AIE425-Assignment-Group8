@@ -1,0 +1,51 @@
+{
+  "experiment": "Section 3 Part 1 - K-means clustering quality",
+  "feature_source": "fixed training partition only",
+  "features": [
+    "mean_rating",
+    "log1p_rating_count",
+    "rating_std"
+  ],
+  "standardization": "Z-score via StandardScaler",
+  "seed": 425,
+  "k_values": [
+    5,
+    10,
+    15,
+    20,
+    30,
+    50
+  ],
+  "n_users": 69878,
+  "n_training_ratings": 8000081,
+  "silhouette_sample_size": 5000,
+  "silhouette_random_state": 425,
+  "elbow_k_estimate": 20,
+  "silhouette_candidate_ks_near_elbow": [
+    15,
+    20,
+    30
+  ],
+  "recommended_k_for_followup_cf": 15,
+  "recommendation_rule": "Estimate elbow using maximum normalized perpendicular distance from endpoint WCSS line; among elbow K and its immediate tested neighbors, choose the highest silhouette score.",
+  "scaler_mean": [
+    3.613745400080115,
+    4.1864708716090275,
+    0.9479555081680954
+  ],
+  "scaler_scale": [
+    0.4333840263667522,
+    0.9817461126697243,
+    0.22668247937659258
+  ],
+  "outputs": [
+    "user_features_train_only.csv",
+    "user_features_zscore.csv",
+    "cluster_assignments_all_k.csv",
+    "kmeans_quality_metrics.csv",
+    "cluster_characterization_all_k.csv",
+    "kmeans_elbow_curve.png",
+    "kmeans_silhouette_curve.png"
+  ],
+  "elapsed_seconds": 15.284282799999346
+}

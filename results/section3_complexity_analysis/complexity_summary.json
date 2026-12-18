@@ -1,0 +1,64 @@
+{
+  "experiment": "Section 3 Part 3 - Computational Complexity Challenge",
+  "selected_k": 15,
+  "theoretical_k15": {
+    "n_users": 69878,
+    "n_clusters": 15,
+    "cluster_sizes": [
+      7670,
+      6705,
+      6589,
+      6022,
+      5999,
+      5346,
+      4764,
+      4561,
+      4117,
+      4098,
+      4075,
+      4000,
+      2149,
+      2053,
+      1730
+    ],
+    "min_cluster_size": 1730,
+    "max_cluster_size": 7670,
+    "mean_cluster_size": 4658.533333333334,
+    "cluster_size_cv": 0.3683873821547358,
+    "global_pairwise_comparisons": 2441432503,
+    "strict_cluster_pairwise_comparisons": 184818207,
+    "pairwise_reduction_pct": 92.42992764400007,
+    "comparison_reduction_factor": 13.2099133663817,
+    "global_dense_similarity_memory": {
+      "bytes": 39063479072,
+      "MiB": 37253.83670043945,
+      "GiB": 36.3806999027729
+    },
+    "strict_dense_similarity_memory": {
+      "bytes": 2957650336,
+      "MiB": 2820.6351623535156,
+      "GiB": 2.754526525735855
+    },
+    "dense_memory_reduction_pct": 92.42860491112788
+  },
+  "boundary_relaxation_q": 3,
+  "boundary_relaxation_L": 5,
+  "offline_online_definitions": {
+    "offline": "feature extraction, scaling, K-means fitting, and (if used) similarity preprocessing/cache construction before serving requests",
+    "online": "target-to-candidate similarity lookup/computation not precomputed, neighborhood construction, and rating prediction for requested pairs",
+    "timing_caveat": "The supplied experiment timers measure engine construction, similarity computation, neighborhood construction, and prediction separately; do not add K-means times to online latency."
+  },
+  "memory_method": "Estimated dense similarity storage as number_of_entries * 8 bytes (float64); this is a theoretical storage comparison, not measured process peak RAM.",
+  "cluster_imbalance": {
+    "min": 1730,
+    "max": 7670,
+    "mean": 4658.533333333334,
+    "coefficient_of_variation": 0.3683873821547358
+  },
+  "limitations": [
+    "Theoretical all-user comparison counts are not the same as measured comparisons for the 30-target-user cohort.",
+    "Dense-matrix memory estimates are not measured peak resident memory.",
+    "Boundary-relaxed memory estimates the dense target-user-by-candidate-user blocks actually shaped by the saved experiment; sparse preprocessing structures are excluded.",
+    "Runtime is hardware- and load-dependent."
+  ]
+}

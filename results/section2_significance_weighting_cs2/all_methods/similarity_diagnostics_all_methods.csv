@@ -1,0 +1,4 @@
+method,attempted_comparisons,comparisons_with_overlap,positive_similarities,negative_similarities,undefined_similarities,reason_ok,reason_no_overlap,reason_too_few_common_items,reason_zero_norm,reason_zero_variance,reason_self_comparison
+raw_cosine,2096310,1799839,1799839,0,296501,1799839,296471,0,0,0,30
+mean_centered_cosine,2096310,1799839,1200797,585207,307866,1788474,296471,0,11365,0,30
+pearson,2096310,1799839,887535,409385,753638,1342702,296471,263300,0,193837,30

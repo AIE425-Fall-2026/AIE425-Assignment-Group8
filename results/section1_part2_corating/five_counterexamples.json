@@ -1,0 +1,109 @@
+[
+  {
+    "id": "CE1",
+    "claim": "cosine = 1.0 can coexist with a very low Jaccard (Q1.4)",
+    "evidence": {
+      "target_idx": 11495,
+      "target_user_id": 11816,
+      "cand_idx": 16245,
+      "cand_user_id": 16681,
+      "n_target": 105,
+      "n_cand": 1897,
+      "overlap": 2,
+      "cosine_common": 1.0,
+      "cosine_full": 0.0050634308680257215,
+      "jaccard": 0.001,
+      "overlap_coef": 0.01904761904761905,
+      "mad_common": 2.0
+    }
+  },
+  {
+    "id": "CE2",
+    "claim": "a candidate with only 3 co-ratings can beat (higher cosine, lower MAD) a candidate with >=30 co-ratings, so overlap size alone cannot decide the preferred neighbour; yet 3 ratings are fragile evidence (Q1.5)",
+    "evidence": {
+      "target_idx": 39992,
+      "A_cand_idx": 900,
+      "A_overlap": 3,
+      "A_cosine": 1.0,
+      "A_mad": 0.0,
+      "A_jaccard": 0.024193548387096774,
+      "B_cand_idx": 2930,
+      "B_overlap": 30,
+      "B_cosine": 0.9552180245467528,
+      "B_mad": 1.5666666666666667,
+      "B_jaccard": 0.07211538461538461,
+      "A_more_similar": true,
+      "A_less_disagreement": true,
+      "gap": 1.5666666666666667
+    }
+  },
+  {
+    "id": "CE3",
+    "claim": "adding co-rated items can LOWER cosine (Q1.6)",
+    "evidence": {
+      "target_idx": 61167,
+      "cand_idx": 44295,
+      "final_overlap": 38,
+      "cosine_at_k": {
+        "1": 1.0,
+        "2": 0.8574929257125441,
+        "3": 0.35007002100700246,
+        "5": 0.7001095368164211,
+        "10": 0.5609367484406524,
+        "20": 0.6879592648866708,
+        "38": 0.6356119077308351
+      },
+      "drop_from_early_max": 0.3643880922691649
+    },
+    "toy_example": {
+      "A": [
+        5,
+        5,
+        1
+      ],
+      "B": [
+        5,
+        5,
+        5
+      ],
+      "cos_first2": 1.0,
+      "cos_all3": 0.8892972917998876
+    }
+  },
+  {
+    "id": "CE4",
+    "claim": "high raw cosine with large rating disagreement (cosine ignores rating level)",
+    "evidence": {
+      "target_idx": 32322,
+      "target_user_id": 33129,
+      "cand_idx": 56927,
+      "cand_user_id": 58223,
+      "n_target": 80,
+      "n_cand": 71,
+      "overlap": 5,
+      "cosine_common": 1.0,
+      "cosine_full": 0.01296663056572718,
+      "jaccard": 0.03424657534246575,
+      "overlap_coef": 0.07042253521126761,
+      "mad_common": 4.5
+    }
+  },
+  {
+    "id": "CE5",
+    "claim": "high Jaccard without high cosine (T6): large shared item set, different tastes",
+    "evidence": {
+      "target_idx": 13102,
+      "target_user_id": 13456,
+      "cand_idx": 23657,
+      "cand_user_id": 24285,
+      "n_target": 35,
+      "n_cand": 24,
+      "overlap": 17,
+      "cosine_common": 0.8490935643442814,
+      "cosine_full": 0.5314816418256944,
+      "jaccard": 0.40476190476190477,
+      "overlap_coef": 0.7083333333333334,
+      "mad_common": 1.7647058823529411
+    }
+  }
+]

@@ -1,0 +1,11 @@
+target_idx,target_user_id,activity_group,cand_idx,cand_user_id,n_target,n_cand,overlap,cosine_common,cosine_full,jaccard,overlap_coef,mad_common,group
+1223,1286,low,93,102,30,15,2,1.0,0.128095,0.046512,0.133333,0.0,low_overlap_high_cosine
+2574,2684,medium,46,55,102,29,2,1.0,0.043412,0.015504,0.068966,0.0,low_overlap_high_cosine
+2991,3114,high,743,782,227,17,2,1.0,0.055216,0.008264,0.117647,0.0,low_overlap_high_cosine
+11150,11462,low,161,174,63,64,2,1.0,0.008496,0.016,0.031746,3.0,low_overlap_high_cosine
+11495,11816,medium,10,11,105,53,2,1.0,0.024962,0.012821,0.037736,0.0,low_overlap_high_cosine
+13102,13456,low,4,5,35,70,2,1.0,0.042844,0.019417,0.057143,0.0,low_overlap_high_cosine
+18153,18644,low,119,129,64,45,2,1.0,0.04066,0.018692,0.044444,0.0,low_overlap_high_cosine
+20557,21106,high,3112,3239,472,34,2,1.0,0.013952,0.003968,0.058824,0.0,low_overlap_high_cosine
+26211,26901,low,90,99,37,36,2,1.0,0.0465,0.028169,0.055556,0.0,low_overlap_high_cosine
+26262,26954,medium,323,342,72,19,2,1.0,0.071416,0.022472,0.105263,0.5,low_overlap_high_cosine

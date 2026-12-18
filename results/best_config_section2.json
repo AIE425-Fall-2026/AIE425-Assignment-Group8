@@ -1,0 +1,7 @@
+{
+    "similarity": "mean_centered_cosine",
+    "beta": 40,
+    "k": 40,
+    "source": "validation",
+    "cs3_k_selection_metric": "validation_mae"
+}

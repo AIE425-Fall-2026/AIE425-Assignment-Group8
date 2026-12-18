@@ -1,0 +1,38 @@
+{
+    "selection_criteria": {
+        "minimum_ratings_per_user": 20,
+        "average_rating_rounding": 2,
+        "selection_method": "For each rounded-mean group with at least three users, select users with the lowest, middle, and highest rating standard deviations. Choose the group with the greatest sum of pairwise Total Variation Distances."
+    },
+    "common_rounded_average": 2.5,
+    "users": [
+        {
+            "user_id": 49209,
+            "rating_count": 20,
+            "average_rating": 2.5,
+            "rounded_mean": 2.5,
+            "rating_std": 0.0
+        },
+        {
+            "user_id": 58954,
+            "rating_count": 20,
+            "average_rating": 2.5,
+            "rounded_mean": 2.5,
+            "rating_std": 1.2041594578792296
+        },
+        {
+            "user_id": 53854,
+            "rating_count": 20,
+            "average_rating": 2.5,
+            "rounded_mean": 2.5,
+            "rating_std": 1.9364916731037085
+        }
+    ],
+    "pairwise_total_variation_distances": {
+        "user_1_vs_user_2": 1.0,
+        "user_1_vs_user_3": 0.9500000000000001,
+        "user_2_vs_user_3": 0.8500000000000001,
+        "sum_of_pairwise_distances": 2.8000000000000003
+    },
+    "interpretation_note": "Different rating distributions indicate different rating habits. They do not by themselves prove different item preferences because the users may have rated different items."
+}

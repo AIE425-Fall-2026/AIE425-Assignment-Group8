@@ -1,0 +1,116 @@
+{
+    "experiment": "Section 3 Part 3 - Task 9 - Effect of Increasing K",
+    "data_protocol": {
+        "feature_source": "subtrain_only",
+        "scaler_fit_source": "subtrain_only",
+        "kmeans_fit_source": "subtrain_only",
+        "cf_training_source": "subtrain_only",
+        "evaluation_source": "validation_only",
+        "test_used": false
+    },
+    "settings": {
+        "seed": 425,
+        "k_values": [
+            5,
+            10,
+            15,
+            20,
+            30,
+            50
+        ],
+        "features": [
+            "mean_rating",
+            "log1p_rating_count",
+            "rating_std"
+        ],
+        "scaling": "StandardScaler Z-score",
+        "similarity": "mean_centered_cosine",
+        "beta": 40,
+        "neighborhood_size": 40,
+        "silhouette_sample_size": 5000,
+        "kmeans_n_init": 10,
+        "kmeans_max_iter": 300,
+        "kmeans_algorithm": "lloyd"
+    },
+    "evaluation": {
+        "target_users": 30,
+        "validation_pairs": 839,
+        "same_target_users_for_all_k": true,
+        "same_validation_pairs_for_all_k": true,
+        "mae_rmse_on_successful_predictions_only": true,
+        "coverage_reported_separately": true
+    },
+    "best_validation_results": {
+        "lowest_mae_k": 50,
+        "lowest_mae": 0.7434856806697058,
+        "lowest_rmse_k": 50,
+        "lowest_rmse": 0.9827440042927078,
+        "highest_coverage_k": 10,
+        "highest_coverage_pct": 87.0083432657926
+    },
+    "common_pair_metrics": [
+        {
+            "method": "K=5",
+            "n_common_pairs": 596,
+            "mae": 0.7223607870241207,
+            "rmse": 0.9247748876858264
+        },
+        {
+            "method": "K=10",
+            "n_common_pairs": 596,
+            "mae": 0.7152780173752655,
+            "rmse": 0.9330236182272308
+        },
+        {
+            "method": "K=15",
+            "n_common_pairs": 596,
+            "mae": 0.7170892175782818,
+            "rmse": 0.9288097223372598
+        },
+        {
+            "method": "K=20",
+            "n_common_pairs": 596,
+            "mae": 0.7109909437287087,
+            "rmse": 0.9409497849110446
+        },
+        {
+            "method": "K=30",
+            "n_common_pairs": 596,
+            "mae": 0.7190782047351963,
+            "rmse": 0.9540511101161318
+        },
+        {
+            "method": "K=50",
+            "n_common_pairs": 596,
+            "mae": 0.7186370425402471,
+            "rmse": 0.9361717517759344
+        }
+    ],
+    "methodology_notes": [
+        "All user features were calculated from SUBTRAIN only.",
+        "StandardScaler was fitted on SUBTRAIN features only.",
+        "KMeans was fitted on SUBTRAIN features only.",
+        "The same fixed 30 target users were used for every K.",
+        "The same validation user-item pairs were evaluated for every K.",
+        "Strict cluster-restricted similarity was computed independently inside each cluster.",
+        "Global user indices were preserved when constructing cluster similarity engines.",
+        "Mean-centered cosine, beta=40, and maximum neighborhood size=40 were fixed across experiments.",
+        "MAE and RMSE use successfully predicted pairs only.",
+        "Coverage uses all requested validation pairs.",
+        "Common-pair metrics compare K values on the same successfully predicted validation pairs.",
+        "The test partition was not used in this sensitivity experiment.",
+        "Similarity runtime is engine construction plus similarity computation; neighborhood construction is reported separately.",
+        "Runtime measurements may vary between executions and hardware conditions."
+    ],
+    "output_files": [
+        "k_sensitivity_validation_metrics.csv",
+        "k_sensitivity_validation_predictions.csv",
+        "k_sensitivity_per_user_metrics.csv",
+        "k_sensitivity_common_pairs.csv",
+        "k_sensitivity_cluster_details.csv",
+        "k_sensitivity_target_users.csv",
+        "k_sensitivity_accuracy_coverage.png",
+        "k_sensitivity_efficiency.png"
+    ],
+    "elapsed_seconds": 20.025844800002233
+}

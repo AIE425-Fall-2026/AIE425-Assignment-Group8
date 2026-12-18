@@ -1,0 +1,28 @@
+{
+    "dataset_statistics": {
+        "number_of_users": 69878,
+        "number_of_items": 10677,
+        "number_of_observed_ratings": 10000054,
+        "possible_user_item_pairs": 746087406,
+        "matrix_density": 0.013403327706083809,
+        "matrix_density_percentage": 1.340332770608381,
+        "matrix_sparsity": 0.9865966722939162,
+        "matrix_sparsity_percentage": 98.65966722939163,
+        "global_average_rating": 3.512421932921562,
+        "minimum_rating": 0.5,
+        "maximum_rating": 5.0
+    },
+    "cleaning_report": {
+        "raw_rows": 10000054,
+        "dropped_missing": 0,
+        "dropped_out_of_range": 0,
+        "dropped_off_grid": 0,
+        "rows_in_duplicate_groups": 0,
+        "conflicting_duplicate_pairs": 0,
+        "duplicates_removed": 0,
+        "duplicate_rule": "keep_latest_timestamp",
+        "clean_rows": 10000054,
+        "n_users": 69878,
+        "n_items": 10677
+    }
+}

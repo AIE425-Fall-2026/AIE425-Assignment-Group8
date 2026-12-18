@@ -1,0 +1,2 @@
+similarity,selected_beta,k,n_requested,n_predicted,coverage_pct,mae,rmse
+mean_centered_cosine,40,10,1096,751,68.52189781021897,0.7715687206395306,0.9884124943004828

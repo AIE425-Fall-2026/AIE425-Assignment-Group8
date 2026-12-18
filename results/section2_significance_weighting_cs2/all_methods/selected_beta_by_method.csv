@@ -1,0 +1,4 @@
+method,selected_beta,k,selection_partition,selection_metric,validation_mae,validation_rmse,validation_coverage_pct
+raw_cosine,20,10,validation,MAE,0.7939720391761663,1.0369390591060523,59.594755661501786
+mean_centered_cosine,40,10,validation,MAE,0.8167250138122156,1.0604700342820612,75.68533969010727
+pearson,40,10,validation,MAE,0.8549967940926705,1.1107867785759387,77.47318235995232

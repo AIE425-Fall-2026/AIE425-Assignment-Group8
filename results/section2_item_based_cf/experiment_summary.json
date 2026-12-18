@@ -1,0 +1,139 @@
+{
+  "experiment": "Section 2 Part 2 - Item-Based CF Reliability and Prediction Stability",
+  "seed": 425,
+  "protocol": {
+    "validation_fit": "subtrain",
+    "validation_labels": "validation",
+    "test_fit": "train",
+    "test_evaluated_once": true,
+    "target_users": 30,
+    "target_items": 20,
+    "target_item_selection": "10 most-rated + 10 least-rated items by SUBTRAIN counts",
+    "test_pairs_are_identical_for_item_and_user_methods": true,
+    "mae_rmse_on_successful_predictions_only": true,
+    "coverage_reported_separately": true
+  },
+  "selected_item_configuration": {
+    "beta": 5,
+    "k": 5,
+    "min_common": 1,
+    "selection_metric": "lowest validation MAE; tie-break higher coverage"
+  },
+  "validation_selected_metrics": {
+    "mae": 0.5869052836122,
+    "rmse": 0.820691001579068,
+    "coverage_pct": 75.0,
+    "n_requested": 24.0,
+    "n_predicted": 18.0
+  },
+  "test_stage_timings_20_target_items": {
+    "similarity_build_seconds": 6.163169899999048,
+    "neighborhood_build_seconds": 0.00791880000178935,
+    "prediction_seconds": 0.003576700000849087
+  },
+  "test_metrics": {
+    "item_based_20_target_items": {
+      "n_requested": 41,
+      "n_predicted": 36,
+      "coverage_pct": 87.8048780487805,
+      "mae": 0.5889744655906021,
+      "rmse": 0.9006095051674604
+    },
+    "user_based_paired_20_target_items": {
+      "n_requested": 41,
+      "n_predicted": 41,
+      "coverage_pct": 100.0,
+      "mae": 0.611777924235649,
+      "rmse": 0.7472727167889366
+    },
+    "item_based_all_target_test_pairs": {
+      "n_requested": 1096,
+      "n_predicted": 788,
+      "coverage_pct": 71.89781021897811,
+      "mae": 0.6982597568404803,
+      "rmse": 1.03219815586752
+    },
+    "user_based_all_target_test_pairs": {
+      "n_requested": 1096,
+      "n_predicted": 942,
+      "coverage_pct": 85.94890510948905,
+      "mae": 0.7456654112366491,
+      "rmse": 0.9580693231738233
+    }
+  },
+  "integration_benchmark": {
+    "n_target_test_pairs": 1096,
+    "n_distinct_test_items": 810,
+    "item_similarity_build": {
+      "similarity_build_seconds": 185.57023320000008,
+      "n_target_items": 810,
+      "n_candidate_items": 10677,
+      "similarity_matrix_shape": [
+        810,
+        10677
+      ]
+    },
+    "neighborhood_build_seconds": 0.38784680000389926,
+    "prediction_seconds": 0.14741879999928642,
+    "same_test_pairs_for_item_and_user_methods": true,
+    "common_pair_metrics": [
+      {
+        "method": "item_based_adjusted_cosine",
+        "n_common_pairs": 720,
+        "mae": 0.6756894985593735,
+        "rmse": 1.0089532439583644
+      },
+      {
+        "method": "user_based_mean_centered_cosine",
+        "n_common_pairs": 720,
+        "mae": 0.7164025576358529,
+        "rmse": 0.9284464343336527
+      }
+    ]
+  },
+  "paired_common_pair_metrics": [
+    {
+      "method": "item_based_adjusted_cosine",
+      "n_common_pairs": 36,
+      "mae": 0.5889744655906021,
+      "rmse": 0.9006095051674604
+    },
+    {
+      "method": "user_based_mean_centered_cosine",
+      "n_common_pairs": 36,
+      "mae": 0.6125057243385954,
+      "rmse": 0.7621576686091748
+    }
+  ],
+  "user_based_reference_config": {
+    "similarity": "mean_centered_cosine",
+    "beta": 40,
+    "k": 40,
+    "source": "validation_selected"
+  },
+  "similarity_build": {
+    "subtrain": {
+      "similarity_build_seconds": 4.431302700002561,
+      "n_target_items": 20,
+      "n_candidate_items": 10677,
+      "similarity_matrix_shape": [
+        20,
+        10677
+      ]
+    },
+    "train": {
+      "similarity_build_seconds": 6.163169899999048,
+      "n_target_items": 20,
+      "n_candidate_items": 10677,
+      "similarity_matrix_shape": [
+        20,
+        10677
+      ]
+    }
+  },
+  "limitations": [
+    "Test comparisons are restricted to test observations from the 30 target users and 20 selected target items.",
+    "Target items are selected from training counts only.",
+    "The item similarity computation stores only a 20-by-number-of-items target similarity block, not a full item-item matrix."
+  ]
+}

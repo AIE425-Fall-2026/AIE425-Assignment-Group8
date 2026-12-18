@@ -1,0 +1,8 @@
+{
+    "classification_method": "Tertile-based classification",
+    "strict_rule": "average_rating <= 3.460793146087264",
+    "moderate_rule": "3.460793146087264 < average_rating <= 3.8055555555555554",
+    "generous_rule": "average_rating > 3.8055555555555554",
+    "lower_threshold": 3.460793146087264,
+    "upper_threshold": 3.8055555555555554
+}

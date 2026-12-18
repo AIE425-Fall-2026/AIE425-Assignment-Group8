@@ -1,0 +1,56 @@
+{
+  "seed": 425,
+  "similarity": "mean_centered_cosine",
+  "beta": 40,
+  "prediction_neighborhood_k": 40,
+  "np_k": 10,
+  "selected_kmeans_k": 15,
+  "n_target_users": 30,
+  "n_target_test_pairs": 1096,
+  "data_used": "training matrix for similarities, neighbours and predictions; target-user TEST pairs only to evaluate; no parameter tuned here",
+  "crosscheck_vs_saved_part1_predictions": {
+    "performed": true,
+    "tolerance": 1e-09,
+    "passed": true,
+    "global_cf": {
+      "rows_saved": 1096,
+      "rows_mine": 1096,
+      "same_row_count": true,
+      "same_pairs": true,
+      "same_nan_pattern": true,
+      "max_abs_diff": 8.881784197001252e-16,
+      "passed": true
+    },
+    "cluster_restricted_cf": {
+      "rows_saved": 1096,
+      "rows_mine": 1096,
+      "same_row_count": true,
+      "same_pairs": true,
+      "same_nan_pattern": true,
+      "max_abs_diff": 8.881784197001252e-16,
+      "passed": true
+    }
+  },
+  "overall_metrics": {
+    "global": {
+      "n_requested": 1096,
+      "n_predicted": 942,
+      "coverage_pct": 85.94890510948905,
+      "mae": 0.7456654112366491,
+      "rmse": 0.9580693231738233
+    },
+    "strict_cluster": {
+      "n_requested": 1096,
+      "n_predicted": 936,
+      "coverage_pct": 85.4014598540146,
+      "mae": 0.7314925835831871,
+      "rmse": 0.9612968920379104
+    },
+    "common_pairs": {
+      "n": 869,
+      "mae_global": 0.733973014100516,
+      "mae_strict": 0.7223298244410438
+    }
+  },
+  "elapsed_seconds": 29.82
+}

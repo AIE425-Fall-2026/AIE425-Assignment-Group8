@@ -1,0 +1,63 @@
+{
+  "experiment": "Section 3 Part 1 - Global vs Strict Cluster-Restricted User-Based CF",
+  "selected_kmeans_k": 15,
+  "similarity_method": "mean_centered_cosine",
+  "significance_discount_beta": 40,
+  "neighborhood_size_maximum_k": 40,
+  "prediction_formula": "mean-centered neighborhood CF",
+  "target_users": 30,
+  "test_pairs": 1096,
+  "same_target_users_and_test_pairs": true,
+  "global": {
+    "engine_build_seconds": 0.3736580000258982,
+    "similarity_seconds": 1.1609471999108791,
+    "neighborhood_build_seconds": 0.10917949979193509,
+    "total_similarity_seconds": 1.5346051999367774,
+    "pairwise_comparisons": 2096310,
+    "comparisons_with_overlap": 1904769,
+    "n_predicted": 942,
+    "coverage_pct": 85.94890510948905,
+    "mae": 0.7456654112366491,
+    "rmse": 0.9580693231738233,
+    "prediction_seconds": 0.16646930016577244
+  },
+  "cluster_restricted": {
+    "engine_build_seconds": 0.25815649959258735,
+    "similarity_seconds": 0.09636759967543185,
+    "neighborhood_build_seconds": 0.008545799879357219,
+    "total_similarity_seconds": 0.3545240992680192,
+    "pairwise_comparisons": 163142,
+    "comparisons_with_overlap": 145560,
+    "n_predicted": 936,
+    "coverage_pct": 85.4014598540146,
+    "mae": 0.7314925835831871,
+    "rmse": 0.9612968920379104,
+    "prediction_seconds": 0.15735650015994906
+  },
+  "comparison": {
+    "pairwise_comparison_reduction_pct": 92.21765864781449,
+    "measured_similarity_time_speedup_global_over_cluster": 4.328634366761681,
+    "mae_change_cluster_minus_global": -0.01417282765346195,
+    "rmse_change_cluster_minus_global": 0.003227568864087038,
+    "coverage_change_percentage_points_cluster_minus_global": -0.5474452554744431
+  },
+  "methodology_notes": [
+    "K-means features and labels were generated from the fixed training partition only.",
+    "Global and cluster-restricted CF use identical target users and test pairs.",
+    "Both methods use the same mean-centered cosine similarity, beta, and maximum neighborhood size.",
+    "Strict cluster-restricted similarity is computed only among users assigned to the same cluster.",
+    "Prediction uses the full training matrix for target and neighbor means and observed neighbor ratings.",
+    "MAE and RMSE are computed only for successfully predicted pairs; coverage is reported separately.",
+    "Similarity runtime is engine construction plus similarity computation; neighborhood construction is timed separately and excluded from similarity_total_seconds for both methods.",
+    "Runtime is measured on this execution environment and may vary between runs."
+  ],
+  "source_kmeans_recommendation": "Estimate elbow using maximum normalized perpendicular distance from endpoint WCSS line; among elbow K and its immediate tested neighbors, choose the highest silhouette score.",
+  "output_files": [
+    "global_vs_cluster_metrics.csv",
+    "global_vs_cluster_predictions.csv",
+    "global_vs_cluster_per_user_metrics.csv",
+    "cluster_computation_details.csv",
+    "target_users_with_clusters.csv"
+  ],
+  "elapsed_seconds": 21.65979370009154
+}

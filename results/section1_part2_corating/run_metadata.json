@@ -1,0 +1,87 @@
+{
+  "seed": 425,
+  "cosine_primary": "cosine_common",
+  "high_cosine": 0.99,
+  "low_overlap_range": [
+    2,
+    5
+  ],
+  "high_overlap_min": 30,
+  "high_jaccard_quantile": 0.9,
+  "agreement_mad_max": 0.5,
+  "relative_overlap_max": 0.1,
+  "data_used": "TRAINING ratings only",
+  "targets": [
+    1223,
+    11150,
+    13102,
+    18153,
+    26211,
+    31918,
+    34894,
+    39992,
+    57489,
+    61483,
+    2574,
+    11495,
+    26262,
+    32322,
+    34878,
+    36484,
+    37314,
+    38113,
+    63519,
+    65506,
+    2991,
+    20557,
+    27911,
+    47930,
+    56168,
+    57475,
+    57929,
+    58306,
+    59746,
+    61167
+  ],
+  "crosscheck_vs_shared_engine": {
+    "pairs_checked": 1904769,
+    "max_abs_diff": 0.0,
+    "passed": true
+  },
+  "split_report": {
+    "n_ratings": 10000054,
+    "n_users": 69878,
+    "n_items": 10677,
+    "n_train": 8000081,
+    "n_test": 1999973,
+    "n_validation": 1599973
+  },
+  "overall": {
+    "n_targets": 30,
+    "n_pairs_overlap_ge1": 1904769,
+    "overlap_quantiles": {
+      "0.5": 7.0,
+      "0.75": 16.0,
+      "0.9": 31.0,
+      "0.99": 88.0
+    },
+    "share_overlap_eq1_pct": 9.596386753459344,
+    "share_overlap_lt5_pct": 34.074105573956736,
+    "share_overlap_ge30_pct": 10.827192168709171,
+    "share_cos_ge_high_pct": 20.84872233850929,
+    "share_cos_ge_high_among_overlap_eq1_pct": 100.0,
+    "share_cos_ge_high_among_overlap_ge30_pct": 0.1978344881759951,
+    "share_overlap_ge_beta_pct": {
+      "5": 65.92589442604326,
+      "10": 41.496317926215724,
+      "20": 19.688634159837754,
+      "40": 6.465718415198904
+    },
+    "mean_cosine_overlap_lt5": 0.9694350593480354,
+    "mean_cosine_overlap_ge30": 0.937150350369581,
+    "cosine_common_vs_full_spearman": -0.28862151009075676,
+    "T7_pool_size": 38946
+  },
+  "warnings": [],
+  "runtime_seconds": 101.52
+}

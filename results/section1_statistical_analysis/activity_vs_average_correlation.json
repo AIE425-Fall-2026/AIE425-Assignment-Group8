@@ -1,0 +1,8 @@
+{
+    "number_of_users": 69878,
+    "pearson_correlation": -0.15608346278264343,
+    "pearson_p_value": 0.0,
+    "spearman_correlation": -0.1070426006125444,
+    "spearman_p_value": 3.8687710534428567e-177,
+    "interpretation_note": "Correlation describes association, not causation."
+}

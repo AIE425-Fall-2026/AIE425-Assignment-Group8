@@ -1,0 +1,31 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+dataset/ml-10M100K/ratings.dat
+
+results/cache/
+
+results/section3_k_sensitivity_backup_20261213/

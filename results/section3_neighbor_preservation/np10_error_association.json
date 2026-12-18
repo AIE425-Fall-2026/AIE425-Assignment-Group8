@@ -1,0 +1,32 @@
+{
+  "np10_vs_delta_mae_common_strict_minus_global": {
+    "n_users": 30,
+    "spearman_rho": -0.22490990045219086,
+    "p_value": 0.23211769341401658
+  },
+  "np10_vs_strict_mae_common": {
+    "n_users": 30,
+    "spearman_rho": 0.23833357694314375,
+    "p_value": 0.2046875909273437
+  },
+  "np10_vs_coverage_change_pp_strict_minus_global": {
+    "n_users": 30,
+    "spearman_rho": 0.5814228450764928,
+    "p_value": 0.000752615200497282
+  },
+  "np40_vs_delta_mae_common_strict_minus_global": {
+    "n_users": 30,
+    "spearman_rho": -0.1738786586517425,
+    "p_value": 0.3581312316748327
+  },
+  "np40_vs_strict_mae_common": {
+    "n_users": 30,
+    "spearman_rho": 0.2558134482707698,
+    "p_value": 0.17242892336635182
+  },
+  "np40_vs_coverage_change_pp_strict_minus_global": {
+    "n_users": 30,
+    "spearman_rho": 0.5369223617345928,
+    "p_value": 0.00221951985877983
+  }
+}

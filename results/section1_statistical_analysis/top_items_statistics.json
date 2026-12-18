@@ -1,0 +1,9 @@
+{
+    "definition": "Exactly ceil(10% of all items), ranked by rating count descending; ties are broken by item_id ascending.",
+    "total_items": 10677,
+    "top_items_count": 1068,
+    "total_observed_ratings": 10000054,
+    "ratings_received_by_top_items": 6916033,
+    "share_of_all_ratings": 0.691599565362347,
+    "share_of_all_ratings_percentage": 69.1599565362347
+}

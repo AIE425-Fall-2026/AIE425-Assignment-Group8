@@ -1,0 +1,11 @@
+{
+  "cosine_column": "cosine_common",
+  "high_cosine_threshold": 0.99,
+  "high_jaccard_threshold": 0.10204081632653061,
+  "high_jaccard_quantile": 0.9,
+  "spearman_cosine_vs_jaccard": -0.36710920827651466,
+  "spearman_cosine_vs_overlap": -0.47424913352816417,
+  "spearman_jaccard_vs_overlap": 0.793488200905309,
+  "p_high_jaccard_given_high_cosine": 0.006962630942788074,
+  "p_high_cosine_given_high_jaccard": 0.014488956428328138
+}

@@ -1,0 +1,3 @@
+method,n_common_pairs,mae,rmse
+item_based_adjusted_cosine,720,0.6756894985593735,1.0089532439583644
+user_based_mean_centered_cosine,720,0.7164025576358529,0.9284464343336527

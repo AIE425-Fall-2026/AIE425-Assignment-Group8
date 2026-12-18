@@ -1,0 +1,45 @@
+{
+  "same_test_pairs": true,
+  "same_test_pairs_verified_by_user_item_keys": true,
+  "same_actual_ratings_verified": true,
+  "same_target_users": 30,
+  "same_test_pairs_count": 1096,
+  "selected_boundary_relaxation": {
+    "q": 3,
+    "L": 5,
+    "method": "relaxed_q3_L5",
+    "validation_mae": 0.7361695658878104,
+    "validation_rmse": 0.9702567944581916,
+    "validation_coverage_pct": 87.24672228843862,
+    "strict_validation_coverage_pct": 85.57806912991657,
+    "coverage_constraint_satisfied": true,
+    "selection_rule": "Lowest validation MAE among relaxed configurations whose coverage is at least strict validation coverage; ties are resolved by fewer candidate comparisons, then smaller q, then smaller L. If no relaxed configuration meets the strict coverage threshold, choose lowest MAE, then higher coverage, then lower comparisons."
+  },
+  "recommended_configuration": {
+    "configuration": "Boundary-relaxed clustering-based user CF",
+    "family": "within + nearest external clusters",
+    "n_requested": 1096,
+    "n_predicted": 948,
+    "coverage_pct": 86.4963503649635,
+    "mae": 0.7323389039233267,
+    "rmse": 0.9646094574320339,
+    "similarity_comparisons": 635433,
+    "similarity_build_plus_compute_seconds": 1.369621800025925,
+    "neighborhood_build_seconds": 0.046735999872907996,
+    "prediction_seconds": 0.15461089997552335,
+    "estimated_similarity_memory_MiB": 4.848197937011719,
+    "memory_basis": "Part 3 upper-bound dense candidate-block estimate",
+    "rule": "Lowest MAE among methods within 1.0 percentage point of the highest coverage; tie-break lower similarity build+compute time, then lower RMSE."
+  },
+  "dataset_specific_conclusions": [
+    "The observed accuracy/coverage/runtime trade-off is specific to the fixed MovieLens 10M split, selected 30-user cohort, and this execution environment.",
+    "Theoretical pair-count and dense-memory scaling formulas generalize, but actual constants depend on sparsity, implementation, hardware, and cache policy."
+  ],
+  "limitations": [
+    "Item-based full-target TEST results use beta, k, and minimum-overlap selected on the 20-item validation case study; this choice is explicit and must be discussed.",
+    "Dense-memory values are theoretical estimates, not measured peak process RAM.",
+    "Item-based similarity comparisons count target-item-to-candidate-item pairs and are not semantically identical to user-user comparisons.",
+    "Runtime values are hardware-dependent and should be rerun on the submission machine for final reporting."
+  ],
+  "engineering_answer": "The computationally cheapest configuration is not automatically the most appropriate. Select based on prediction error, coverage, latency, memory, stability, and application requirements rather than pair-count reduction alone."
+}

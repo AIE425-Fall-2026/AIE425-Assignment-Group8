@@ -1,0 +1,28 @@
+{
+  "available": true,
+  "pairs_requested": 1096,
+  "pairs_predicted_by_both": 930,
+  "pairs_relaxed_better": 360,
+  "pairs_relaxed_worse": 369,
+  "pairs_unchanged": 201,
+  "share_relaxed_better_pct": 38.70967741935484,
+  "share_relaxed_worse_pct": 39.67741935483871,
+  "mae_strict_common": 0.7306140529929523,
+  "mae_relaxed_common": 0.7236989007596076,
+  "coverage_strict_pct": 85.40145985401459,
+  "coverage_relaxed_pct": 86.4963503649635,
+  "users_relaxed_better": 14,
+  "users_relaxed_worse": 16,
+  "users_compared": 30,
+  "selected_configuration": {
+    "q": 3,
+    "L": 5,
+    "method": "relaxed_q3_L5",
+    "validation_mae": 0.7361695658878104,
+    "validation_rmse": 0.9702567944581916,
+    "validation_coverage_pct": 87.24672228843862,
+    "strict_validation_coverage_pct": 85.57806912991657,
+    "coverage_constraint_satisfied": true,
+    "selection_rule": "Lowest validation MAE among relaxed configurations whose coverage is at least strict validation coverage; ties are resolved by fewer candidate comparisons, then smaller q, then smaller L. If no relaxed configuration meets the strict coverage threshold, choose lowest MAE, then higher coverage, then lower comparisons."
+  }
+}

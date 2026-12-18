@@ -1,0 +1,6 @@
+user_idx,user_id,activity_group,n_train,n_test,cluster,cluster_size_excluding_target,candidate_share_kept_pct,n_global_neighbors_listed_top10,np10,np10_weighted_by_similarity,top10_similarity_mass_lost,preserved_neighbors_in_top10,n_global_neighbors_listed_top40,np40,np40_weighted_by_similarity
+34878,35738,medium,86,16,6,5345,7.649154943686764,10,0.0,0.0,7.569812789671299,0,40,0.0,0.0
+65506,66987,medium,116,33,12,2052,2.9365885770711393,10,0.0,0.0,6.954831803239567,0,40,0.0,0.0
+2574,2684,medium,102,30,1,6704,9.594000887273351,10,0.0,0.0,6.71754263530239,0,40,0.0,0.0
+32322,33129,medium,80,19,6,5345,7.649154943686764,10,0.0,0.0,6.25764515651099,0,40,0.0,0.0
+38113,39049,medium,77,15,13,4560,6.5257523934914206,10,0.0,0.0,6.047061486357734,0,40,0.0,0.0

@@ -1,0 +1,13 @@
+{
+    "experiment":"CS1 - When Similarity Becomes Misleading",
+    "n_target_users":30,
+    "n_test_pairs":1096,
+    "neighborhood_size":10,
+    "similarity_methods":[
+        "raw_cosine",
+        "mean_centered_cosine",
+        "pearson"
+    ],
+    "n_changed_user_method_comparisons":90,
+    "n_detailed_example_users":2
+}

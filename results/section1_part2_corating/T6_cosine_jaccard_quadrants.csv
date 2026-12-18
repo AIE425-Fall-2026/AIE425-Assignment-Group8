@@ -1,0 +1,5 @@
+quadrant,pairs,share_pct
+high cos & high Jaccard,2765,0.1452
+high cos & low Jaccard,394355,20.7036
+low cos & high Jaccard,188070,9.8736
+low cos & low Jaccard,1319579,69.2776

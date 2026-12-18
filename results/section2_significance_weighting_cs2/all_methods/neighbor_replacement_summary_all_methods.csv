@@ -1,0 +1,13 @@
+method,beta,mean_overlap,mean_replaced,mean_replacement_pct,users_with_changes
+mean_centered_cosine,5,0.0,10.0,100.0,30
+mean_centered_cosine,10,0.0,10.0,100.0,30
+mean_centered_cosine,20,0.0,10.0,100.0,30
+mean_centered_cosine,40,0.0,10.0,100.0,30
+pearson,5,0.1,9.9,99.0,30
+pearson,10,0.0,10.0,100.0,30
+pearson,20,0.0,10.0,100.0,30
+pearson,40,0.0,10.0,100.0,30
+raw_cosine,5,0.0,10.0,100.0,30
+raw_cosine,10,0.0,10.0,100.0,30
+raw_cosine,20,0.0,10.0,100.0,30
+raw_cosine,40,0.0,10.0,100.0,30

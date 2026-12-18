@@ -1,0 +1,61 @@
+{
+    "experiment": "CS3 - Effect of Neighborhood Size",
+    "similarity": "mean_centered_cosine",
+    "beta_from_cs2": 40,
+    "tested_k_values": [
+        5,
+        10,
+        20,
+        40
+    ],
+    "selected_k": 40,
+    "selection_source": "validation",
+    "selection_metric": "MAE",
+    "validation_results": [
+        {
+            "k": 5,
+            "n_requested": 839,
+            "n_predicted": 552,
+            "coverage_pct": 65.79261025029797,
+            "mae": 0.8789335557452664,
+            "rmse": 1.1286587639495262
+        },
+        {
+            "k": 10,
+            "n_requested": 839,
+            "n_predicted": 635,
+            "coverage_pct": 75.68533969010727,
+            "mae": 0.8167250138122156,
+            "rmse": 1.0604700342820612
+        },
+        {
+            "k": 20,
+            "n_requested": 839,
+            "n_predicted": 692,
+            "coverage_pct": 82.47914183551848,
+            "mae": 0.8024685133885722,
+            "rmse": 1.030590989405477
+        },
+        {
+            "k": 40,
+            "n_requested": 839,
+            "n_predicted": 740,
+            "coverage_pct": 88.20023837902265,
+            "mae": 0.7844144438878246,
+            "rmse": 0.9965971306532438
+        }
+    ],
+    "final_test_results": {
+        "similarity": "mean_centered_cosine",
+        "beta": 40,
+        "selected_k": 40,
+        "n_requested": 1096,
+        "n_predicted": 942,
+        "coverage_pct": 85.94890510948905,
+        "mae": 0.7456654112366491,
+        "rmse": 0.9580693231738233
+    },
+    "target_users": 30,
+    "validation_pairs": 839,
+    "test_pairs": 1096
+}

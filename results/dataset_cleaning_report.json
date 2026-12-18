@@ -1,0 +1,21 @@
+{
+    "raw_rows": 10000054,
+    "dropped_missing": 0,
+    "dropped_out_of_range": 0,
+    "dropped_off_grid": 0,
+    "rows_in_duplicate_groups": 0,
+    "conflicting_duplicate_pairs": 0,
+    "duplicates_removed": 0,
+    "duplicate_rule": "keep_latest_timestamp",
+    "clean_rows": 10000054,
+    "n_users": 69878,
+    "n_items": 10677,
+    "seed": 425,
+    "n_ratings": 10000054,
+    "n_train": 8000081,
+    "n_test": 1999973,
+    "n_subtrain": 6400108,
+    "n_validation": 1599973,
+    "test_pairs_moved_back_to_train": 38,
+    "validation_pairs_moved_back_to_subtrain": 43
+}
